@@ -21,7 +21,7 @@ _The video macro allows you to insert video media into your wiki page_
 {video:url=mms://wm.microsoft.com/ms/msnse/0607/28366/CodePlexTeam_Final_MBR.wmv,type=windows}
 ```
 
+<!--
 ## Rendered Markup
-```wiki
 {video:url=mms://wm.microsoft.com/ms/msnse/0607/28366/CodePlexTeam_Final_MBR.wmv,type=windows}
-```
+-->
