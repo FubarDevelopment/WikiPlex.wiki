@@ -7,6 +7,6 @@ _Allows use of wiki formatting characters as literal text._
 ```
 
 ## Rendered Text
-`"text with *unrendered* wiki markup"`
+`text with *unrendered* wiki markup`
 
 *Note: Only use vertical (not curly) quotes to ensure that formatting will not apply.*
