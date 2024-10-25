@@ -11,9 +11,9 @@ bottom content
 
 **Rendered Markup**
 
-top content<br />
-----<br />
-bottom content<br />
+top content
+***
+bottom content
 
 **Notes:**
 
