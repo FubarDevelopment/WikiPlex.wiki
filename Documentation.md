@@ -23,7 +23,7 @@ The following macros are supported by WikiPlex. For usage of each macro, please 
 * [RSS / Atom Feeds](RSS-Support)
 * Source Code Blocks (both [syntax highlighted](Syntax-Highlighting), and [not](Code-Blocks))
 * [Silverlight](Silverlight-Support)
-* [Videos](Video Support) (Flash, Quicktime, Real, Windows Media, YouTube, Channel9, and Vimeo)
+* [Videos](Video-Support) (Flash, Quicktime, Real, Windows Media, YouTube, Channel9, and Vimeo)
 
 ## <a name="integrating" />Integrating WikiPlex into an Application
 Integrating WikiPlex is fairly trivial. Simply add a reference to `WikiPlex.dll` and use the following code to render markup
