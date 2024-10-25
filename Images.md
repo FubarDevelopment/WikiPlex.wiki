@@ -11,9 +11,9 @@ _The following parameters should be added at the end of the image url._
 
 ## Source Markup
 ```wiki
-![](Images_http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321)
-![WikiPlex Logo](Images_http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321)
-![WikiPlex Logo](Images_http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321,height=50,width=150)
+[image:http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321]
+[image:WikiPlex Logo|http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321]
+[image:WikiPlex Logo|http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321,height=50,width=150]
 ```
 
 ## Rendered Markup
@@ -26,7 +26,7 @@ _Images can be hyperlinked using the format below._
 
 ## Source Markup
 ```wiki
-![<Friendly Name>](Images_<image name or link to the image>|<URL pointed to by image>)
+[image:<Friendly Name>|<image name or link to the image>|<URL pointed to by image>]
 ```
 
 For example:
@@ -43,8 +43,8 @@ _Images also allow you to wrap content around the left or right side of it._
 
 ## Source Markup
 ```wiki
-<![](Images_http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321) This content will flow around the image on the right hand side.
->![](Images_http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321) This content will flow around the image on the left hand side.
+<[image:http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321] This content will flow around the image on the right hand side.
+>[image:http://download.codeplex.com/download?ProjectName=WikiPlex&DownloadId=74720&Build=15321] This content will flow around the image on the left hand side.
 ```
 
 <!--
