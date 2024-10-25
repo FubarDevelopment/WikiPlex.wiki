@@ -17,7 +17,7 @@ _Allows for text to be formatted as code for languages in which syntax highlight
 {{ single line of text }}
 ```
 
-!!!!! Rendered Markup
+## Rendered Markup
 
 // multi-line
 ```c#
