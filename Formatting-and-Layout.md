@@ -1,14 +1,14 @@
 # Formatting and Layout
 This page provides a guide for doing simple formatting utilizing various macros.
 
-* [Basic Text Formatting](Basic Text Formatting)
-* [Text Alignment](Text Alignment)
+* [Basic Text Formatting](Basic-Text-Formatting)
+* [Text Alignment](Text-Alignment)
 * [Headings](Headings)
-* [Code Blocks](Code Blocks)
-* [Escaped Markup](Escaped Markup)
+* [Code Blocks](Code-Blocks)
+* [Escaped Markup](Escaped-Markup)
 * [Lists](Lists)
 * [Tables](Tables)
-* [Horizontal Rules](Horizontal Rules)
+* [Horizontal Rules](Horizontal-Rules)
 
 ## Note on block level tags
 
