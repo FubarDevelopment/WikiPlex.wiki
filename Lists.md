@@ -5,8 +5,8 @@ _Allows for the creation of bullted or numbered lists._
 ## Source Markup
 ```wiki
 * Bulleted List 1
-	* Bulleted List 2
-		* Bulleted List 3
+** Bulleted List 2
+*** Bulleted List 3
 
 # Numbered List 1
 ## Numbered List 1.1
@@ -16,7 +16,7 @@ _Allows for the creation of bullted or numbered lists._
 
 * Bulleted List 1
 ## Numbered List 1.1
-		* Bulleted List 1.1.1
+*** Bulleted List 1.1.1
 * Bulleted List 2
 ## Bulleted List 2.1
 ```
